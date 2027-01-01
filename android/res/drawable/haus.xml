@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dasselbe Haus wie web/logo.svg, verkleinert auf den sicheren Bereich des Symbols -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <group android:scaleX="0.68" android:scaleY="0.68" android:translateX="21.4" android:translateY="21">
+        <path android:strokeColor="#FFFFFF" android:strokeWidth="6" android:strokeLineJoin="round" android:strokeLineCap="round" android:pathData="M14,50L48,20l34,30" />
+        <path android:fillColor="#F4D06F" android:pathData="M22,50L48,27l26,23v28H22z" />
+        <path android:strokeColor="#C8281E" android:strokeWidth="6" android:strokeLineCap="round" android:pathData="M33,52v18M43,52v18M53,52v18M63,52v18" />
+    </group>
+</vector>

@@ -1,0 +1,10 @@
+# Angaben zum eigenen Haus und Betriebsdaten nie veröffentlichen
+mein_haus.py
+*.db
+*.db-*
+easy-heizung-daten/
+protokoll*.txt
+*.p12
+*.jks
+*.apk
+__pycache__/

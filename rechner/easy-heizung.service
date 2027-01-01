@@ -1,0 +1,14 @@
+# Benutzer und Ordner anpassen. Erst mit "lesen" prüfen, dann auf "live" umstellen.
+[Unit]
+Description=easy-Heizung (nur Überwachung)
+After=network.target
+
+[Service]
+User=heizung
+SupplementaryGroups=dialout
+ExecStart=/usr/bin/python3 -B /opt/easy-heizung/server.py --betrieb lesen --anschluss /dev/ttyS0 --port 8080
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
